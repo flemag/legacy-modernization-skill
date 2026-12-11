@@ -1,0 +1,8 @@
+{
+  "name": "legacy-modernizer",
+  "version": "0.1.0",
+  "description": "Gated, evidence-based modernization of legacy code by AI agents.",
+  "license": "MIT",
+  "hosts": ["claude-code", "opencode", "cursor", "windsurf", "cline"],
+  "entrypoints": { "skill": "SKILL.md", "agents": "AGENTS.md" }
+}

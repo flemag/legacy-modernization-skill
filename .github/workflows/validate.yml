@@ -1,0 +1,19 @@
+name: validate
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.8", "3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/validate-skill.py --root . --strict
+      - run: python scripts/check-gates.py --root examples/order-pricing-legacy --phase 5
+      - run: python scripts/diff-behavior.py --fixtures examples/order-pricing-legacy/03-fixtures/cases --legacy-cmd "python3 examples/order-pricing-legacy/00-legacy-source/pricing.py" --new-cmd "python3 examples/order-pricing-legacy/04-modernized-output/pricing/cli.py"
