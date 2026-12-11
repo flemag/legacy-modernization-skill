@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="legacy-modernizer banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111c33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+  <rect x="56" y="52" width="10" height="150" rx="5" fill="url(#accent)"/>
+  <text x="92" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#f8fafc">legacy-modernizer</text>
+  <text x="94" y="170" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" fill="#cbd5e1">Modernize legacy code with an AI agent that proves behavior first.</text>
+  <text x="94" y="208" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#94a3b8">Scan. Prove. Lock with tests. Replace slice by slice. No Big Bang.</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600">
+    <rect x="56" y="258" width="168" height="52" rx="26" fill="#164e63"/><text x="140" y="291" text-anchor="middle" fill="#a5f3fc">0 · Intake</text>
+    <rect x="240" y="258" width="168" height="52" rx="26" fill="#164e63"/><text x="324" y="291" text-anchor="middle" fill="#a5f3fc">1 · Archaeology</text>
+    <rect x="424" y="258" width="168" height="52" rx="26" fill="#164e63"/><text x="508" y="291" text-anchor="middle" fill="#a5f3fc">2 · Rules BR-xxx</text>
+    <rect x="608" y="258" width="168" height="52" rx="26" fill="#164e63"/><text x="692" y="291" text-anchor="middle" fill="#a5f3fc">3 · Tests</text>
+    <rect x="792" y="258" width="168" height="52" rx="26" fill="#164e63"/><text x="876" y="291" text-anchor="middle" fill="#a5f3fc">4 · Strangler</text>
+    <rect x="960" y="258" width="168" height="52" rx="26" fill="#065f46"/><text x="1044" y="291" text-anchor="middle" fill="#a7f3d0">5 · Proof</text>
+  </g>
+  <text x="56" y="362" font-family="Consolas, monospace" font-size="20" fill="#64748b">gates G0–G5 · stop rules R1–R7 · quirk ledger · zero-tolerance differential proof</text>
+</svg>
