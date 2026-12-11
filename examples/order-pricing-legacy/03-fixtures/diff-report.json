@@ -1,0 +1,79 @@
+{
+  "accepted_mismatches": 0,
+  "cases": [
+    {
+      "accepted": false,
+      "diffs": [],
+      "id": "01-nominal",
+      "status": "match"
+    },
+    {
+      "accepted": false,
+      "diffs": [],
+      "id": "02-tuesday-59",
+      "status": "match"
+    },
+    {
+      "accepted": false,
+      "diffs": [],
+      "id": "03-tuesday-other",
+      "status": "match"
+    },
+    {
+      "accepted": false,
+      "diffs": [],
+      "id": "04-corsica-over-500",
+      "status": "match"
+    },
+    {
+      "accepted": false,
+      "diffs": [],
+      "id": "05-boundary-500",
+      "status": "match"
+    },
+    {
+      "accepted": false,
+      "diffs": [],
+      "id": "06-food-vat",
+      "status": "match"
+    },
+    {
+      "accepted": false,
+      "diffs": [],
+      "id": "07-books-vat",
+      "status": "match"
+    },
+    {
+      "accepted": false,
+      "diffs": [],
+      "id": "08-mixed-dominant",
+      "status": "match"
+    },
+    {
+      "accepted": false,
+      "diffs": [],
+      "id": "09-credit-line",
+      "status": "match"
+    },
+    {
+      "accepted": false,
+      "diffs": [],
+      "id": "10-loyalty-cap",
+      "status": "match"
+    },
+    {
+      "accepted": false,
+      "diffs": [],
+      "id": "11-belgian-hardware",
+      "status": "match"
+    },
+    {
+      "accepted": false,
+      "diffs": [],
+      "id": "12-accented-zero-qty",
+      "status": "match"
+    }
+  ],
+  "schema_version": 1,
+  "unaccepted_mismatches": 0
+}

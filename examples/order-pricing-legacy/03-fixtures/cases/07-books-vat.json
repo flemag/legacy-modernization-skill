@@ -1,0 +1,40 @@
+{
+  "expected": {
+    "discount": 0.0,
+    "lines": [
+      {
+        "amount": 120.0,
+        "sku": "BK-1"
+      }
+    ],
+    "order_id": "ORD-07",
+    "shipping": 9.9,
+    "subtotal": 120.0,
+    "total": 129.9,
+    "vat": 0.0
+  },
+  "id": "07-books-vat",
+  "input": {
+    "created_at": "2024-01-03",
+    "customer": {
+      "id": "CUST-1",
+      "name": "Acme",
+      "vip": false
+    },
+    "items": [
+      {
+        "category": "books",
+        "name": "Bk 1",
+        "quantity": 3,
+        "sku": "BK-1",
+        "unit_price": 40.0
+      }
+    ],
+    "order_id": "ORD-07",
+    "postal_code": "75001",
+    "shipping": {
+      "country": "FR"
+    }
+  },
+  "options": {}
+}

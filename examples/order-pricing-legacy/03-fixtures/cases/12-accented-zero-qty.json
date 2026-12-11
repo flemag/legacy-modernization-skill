@@ -1,0 +1,51 @@
+{
+  "expected": {
+    "discount": 0.0,
+    "lines": [
+      {
+        "amount": 60.0,
+        "sku": "FD-2"
+      },
+      {
+        "amount": 0.0,
+        "sku": "HW-0"
+      }
+    ],
+    "order_id": "ORD-12",
+    "shipping": 9.9,
+    "subtotal": 60.0,
+    "total": 73.2,
+    "vat": 3.3
+  },
+  "id": "12-accented-zero-qty",
+  "input": {
+    "created_at": "2024-01-03",
+    "customer": {
+      "id": "CUST-1",
+      "name": "José Müller Ñoño",
+      "vip": false
+    },
+    "items": [
+      {
+        "category": "food",
+        "name": "Fd 2",
+        "quantity": 2,
+        "sku": "FD-2",
+        "unit_price": 30.0
+      },
+      {
+        "category": "hardware",
+        "name": "Hw 0",
+        "quantity": 0,
+        "sku": "HW-0",
+        "unit_price": 999.0
+      }
+    ],
+    "order_id": "ORD-12",
+    "postal_code": "69001",
+    "shipping": {
+      "country": "FR"
+    }
+  },
+  "options": {}
+}

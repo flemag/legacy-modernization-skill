@@ -1,0 +1,482 @@
+{
+  "entry_points": [
+    {
+      "kind": "shebang",
+      "line": 1,
+      "path": "00-legacy-source/pricing.py"
+    },
+    {
+      "kind": "shebang",
+      "line": 1,
+      "path": "03-fixtures/generate.py"
+    },
+    {
+      "kind": "shebang",
+      "line": 1,
+      "path": "03-fixtures/run_impl.py"
+    },
+    {
+      "kind": "python-main",
+      "line": 1,
+      "path": "04-modernized-output/pricing/cli.py"
+    },
+    {
+      "kind": "python-main",
+      "line": 125,
+      "path": "04-modernized-output/tests/test_br_coverage.py"
+    },
+    {
+      "kind": "python-main",
+      "line": 63,
+      "path": "04-modernized-output/tests/test_edge_cases.py"
+    }
+  ],
+  "generated_at": "2026-12-11T23:18:26+00:00",
+  "git": {
+    "available": true,
+    "files_with_churn": 37
+  },
+  "hotspots": [
+    {
+      "branches": 22,
+      "churn": 1,
+      "language": "python",
+      "lines": 201,
+      "long_functions": 0,
+      "max_nesting": 3,
+      "path": "00-legacy-source/pricing.py",
+      "score": 0.8,
+      "secrets": [
+        {
+          "kind": "generic-secret-assignment",
+          "line": 38,
+          "preview": "[REDACTED:generic-secret-assignment]"
+        }
+      ],
+      "todos": [
+        {
+          "kind": "FIXME",
+          "line": 37,
+          "text": "# FIXME: move this to the environment someday (ticket LEG-118, 2019)."
+        },
+        {
+          "kind": "TODO",
+          "line": 103,
+          "text": "# TODO: quantity is supposed to be an int, but CSV imports"
+        }
+      ]
+    },
+    {
+      "branches": 15,
+      "churn": 1,
+      "language": "python",
+      "lines": 137,
+      "long_functions": 0,
+      "max_nesting": 3,
+      "path": "04-modernized-output/pricing/calculator.py",
+      "score": 0.6091,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 12,
+      "churn": 1,
+      "language": "python",
+      "lines": 60,
+      "long_functions": 0,
+      "max_nesting": 3,
+      "path": "03-fixtures/run_impl.py",
+      "score": 0.5273,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 11,
+      "churn": 1,
+      "language": "python",
+      "lines": 89,
+      "long_functions": 0,
+      "max_nesting": 4,
+      "path": "03-fixtures/generate.py",
+      "score": 0.5,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 9,
+      "churn": 1,
+      "language": "python",
+      "lines": 97,
+      "long_functions": 0,
+      "max_nesting": 3,
+      "path": "04-modernized-output/pricing/money.py",
+      "score": 0.4455,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 1,
+      "churn": 2,
+      "language": "python",
+      "lines": 64,
+      "long_functions": 0,
+      "max_nesting": 4,
+      "path": "04-modernized-output/tests/test_edge_cases.py",
+      "score": 0.4273,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 0,
+      "churn": 2,
+      "language": "unknown",
+      "lines": 18,
+      "long_functions": 0,
+      "max_nesting": 1,
+      "path": "migration-state.json",
+      "score": 0.4,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 5,
+      "churn": 1,
+      "language": "unknown",
+      "lines": 47,
+      "long_functions": 2,
+      "max_nesting": 0,
+      "path": "02-generated-audit/CHARACTERIZATION-PLAN.md",
+      "score": 0.3364,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 3,
+      "churn": 1,
+      "language": "unknown",
+      "lines": 22,
+      "long_functions": 2,
+      "max_nesting": 0,
+      "path": "02-generated-audit/ADR-001-money-type.md",
+      "score": 0.2818,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 3,
+      "churn": 1,
+      "language": "unknown",
+      "lines": 23,
+      "long_functions": 5,
+      "max_nesting": 0,
+      "path": "02-generated-audit/BUSINESS-RULES-CATALOG.md",
+      "score": 0.2818,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 3,
+      "churn": 1,
+      "language": "unknown",
+      "lines": 37,
+      "long_functions": 0,
+      "max_nesting": 0,
+      "path": "02-generated-audit/INTAKE-BRIEF.md",
+      "score": 0.2818,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 3,
+      "churn": 1,
+      "language": "unknown",
+      "lines": 19,
+      "long_functions": 4,
+      "max_nesting": 0,
+      "path": "02-generated-audit/QUIRK-LEDGER.md",
+      "score": 0.2818,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 3,
+      "churn": 1,
+      "language": "python",
+      "lines": 40,
+      "long_functions": 0,
+      "max_nesting": 3,
+      "path": "04-modernized-output/pricing/cli.py",
+      "score": 0.2818,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 2,
+      "churn": 1,
+      "language": "python",
+      "lines": 126,
+      "long_functions": 0,
+      "max_nesting": 4,
+      "path": "04-modernized-output/tests/test_br_coverage.py",
+      "score": 0.2545,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 1,
+      "churn": 1,
+      "language": "unknown",
+      "lines": 69,
+      "long_functions": 2,
+      "max_nesting": 0,
+      "path": "02-generated-audit/ARCHAEOLOGY-REPORT.md",
+      "score": 0.2273,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 1,
+      "churn": 1,
+      "language": "unknown",
+      "lines": 30,
+      "long_functions": 3,
+      "max_nesting": 0,
+      "path": "02-generated-audit/MIGRATION-ROADMAP.md",
+      "score": 0.2273,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 1,
+      "churn": 1,
+      "language": "python",
+      "lines": 68,
+      "long_functions": 0,
+      "max_nesting": 3,
+      "path": "04-modernized-output/pricing/models.py",
+      "score": 0.2273,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 1,
+      "churn": 1,
+      "language": "unknown",
+      "lines": 33,
+      "long_functions": 4,
+      "max_nesting": 0,
+      "path": "05-shadow-report/SHADOW-REPORT.md",
+      "score": 0.2273,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 0,
+      "churn": 1,
+      "language": "unknown",
+      "lines": 15,
+      "long_functions": 1,
+      "max_nesting": 0,
+      "path": "00-legacy-source/README.md",
+      "score": 0.2,
+      "secrets": [],
+      "todos": []
+    },
+    {
+      "branches": 0,
+      "churn": 1,
+      "language": "unknown",
+      "lines": 297,
+      "long_functions": 0,
+      "max_nesting": 2,
+      "path": "01-legacy-scan/legacy-scan.json",
+      "score": 0.2,
+      "secrets": [],
+      "todos": [
+        {
+          "kind": "FIXME",
+          "line": 48,
+          "text": "\"kind\": \"FIXME\","
+        },
+        {
+          "kind": "FIXME",
+          "line": 50,
+          "text": "\"text\": \"# FIXME: move this to the environment someday (ticket LEG-118, 2019).\""
+        },
+        {
+          "kind": "TODO",
+          "line": 53,
+          "text": "\"kind\": \"TODO\","
+        },
+        {
+          "kind": "TODO",
+          "line": 55,
+          "text": "\"text\": \"# TODO: quantity is supposed to be an int, but CSV imports\""
+        },
+        {
+          "kind": "FIXME",
+          "line": 285,
+          "text": "\"kind\": \"FIXME\","
+        },
+        {
+          "kind": "FIXME",
+          "line": 288,
+          "text": "\"text\": \"# FIXME: move this to the environment someday (ticket LEG-118, 2019).\""
+        },
+        {
+          "kind": "TODO",
+          "line": 291,
+          "text": "\"kind\": \"TODO\","
+        },
+        {
+          "kind": "TODO",
+          "line": 294,
+          "text": "\"text\": \"# TODO: quantity is supposed to be an int, but CSV imports\""
+        }
+      ]
+    }
+  ],
+  "imports": {
+    "count": 6,
+    "edges": [
+      {
+        "from": "04-modernized-output/pricing/__init__.py",
+        "to": "04-modernized-output/pricing/calculator.py"
+      },
+      {
+        "from": "04-modernized-output/pricing/__init__.py",
+        "to": "04-modernized-output/pricing/models.py"
+      },
+      {
+        "from": "04-modernized-output/pricing/__init__.py",
+        "to": "04-modernized-output/pricing/money.py"
+      },
+      {
+        "from": "04-modernized-output/pricing/calculator.py",
+        "to": "04-modernized-output/pricing/models.py"
+      },
+      {
+        "from": "04-modernized-output/pricing/calculator.py",
+        "to": "04-modernized-output/pricing/money.py"
+      },
+      {
+        "from": "04-modernized-output/pricing/models.py",
+        "to": "04-modernized-output/pricing/money.py"
+      }
+    ],
+    "unresolved": [
+      "__future__",
+      "argparse",
+      "dataclasses",
+      "datetime",
+      "decimal",
+      "json",
+      "pathlib",
+      "pricing",
+      "pricing.calculator",
+      "pricing.models",
+      "pricing.money",
+      "subprocess",
+      "sys",
+      "test_br_coverage",
+      "tests.test_br_coverage",
+      "unittest",
+      "urllib.parse"
+    ]
+  },
+  "orphans": [],
+  "root": "examples/order-pricing-legacy",
+  "schema_version": 1,
+  "secrets": [
+    {
+      "kind": "generic-secret-assignment",
+      "line": 38,
+      "path": "00-legacy-source/pricing.py",
+      "preview": "[REDACTED:generic-secret-assignment]"
+    }
+  ],
+  "summary": {
+    "by_language": {
+      "python": 11,
+      "unknown": 26
+    },
+    "bytes": 73730,
+    "files": 37,
+    "lines": 2164,
+    "skipped_binary": 0
+  },
+  "todos": [
+    {
+      "kind": "FIXME",
+      "line": 37,
+      "path": "00-legacy-source/pricing.py",
+      "text": "# FIXME: move this to the environment someday (ticket LEG-118, 2019)."
+    },
+    {
+      "kind": "TODO",
+      "line": 103,
+      "path": "00-legacy-source/pricing.py",
+      "text": "# TODO: quantity is supposed to be an int, but CSV imports"
+    },
+    {
+      "kind": "FIXME",
+      "line": 48,
+      "path": "01-legacy-scan/legacy-scan.json",
+      "text": "\"kind\": \"FIXME\","
+    },
+    {
+      "kind": "FIXME",
+      "line": 50,
+      "path": "01-legacy-scan/legacy-scan.json",
+      "text": "\"text\": \"# FIXME: move this to the environment someday (ticket LEG-118, 2019).\""
+    },
+    {
+      "kind": "TODO",
+      "line": 53,
+      "path": "01-legacy-scan/legacy-scan.json",
+      "text": "\"kind\": \"TODO\","
+    },
+    {
+      "kind": "TODO",
+      "line": 55,
+      "path": "01-legacy-scan/legacy-scan.json",
+      "text": "\"text\": \"# TODO: quantity is supposed to be an int, but CSV imports\""
+    },
+    {
+      "kind": "FIXME",
+      "line": 285,
+      "path": "01-legacy-scan/legacy-scan.json",
+      "text": "\"kind\": \"FIXME\","
+    },
+    {
+      "kind": "FIXME",
+      "line": 288,
+      "path": "01-legacy-scan/legacy-scan.json",
+      "text": "\"text\": \"# FIXME: move this to the environment someday (ticket LEG-118, 2019).\""
+    },
+    {
+      "kind": "TODO",
+      "line": 291,
+      "path": "01-legacy-scan/legacy-scan.json",
+      "text": "\"kind\": \"TODO\","
+    },
+    {
+      "kind": "TODO",
+      "line": 294,
+      "path": "01-legacy-scan/legacy-scan.json",
+      "text": "\"text\": \"# TODO: quantity is supposed to be an int, but CSV imports\""
+    },
+    {
+      "kind": "FIXME",
+      "line": 54,
+      "path": "01-legacy-scan/legacy-scan.md",
+      "text": "- `00-legacy-source/pricing.py:37` FIXME \u2014 # FIXME: move this to the environment someday (ticket LEG-118, 2019)."
+    },
+    {
+      "kind": "TODO",
+      "line": 55,
+      "path": "01-legacy-scan/legacy-scan.md",
+      "text": "- `00-legacy-source/pricing.py:103` TODO \u2014 # TODO: quantity is supposed to be an int, but CSV imports"
+    }
+  ]
+}

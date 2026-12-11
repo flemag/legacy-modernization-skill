@@ -1,0 +1,40 @@
+{
+  "expected": {
+    "discount": 0.0,
+    "lines": [
+      {
+        "amount": 500.0,
+        "sku": "HW-3"
+      }
+    ],
+    "order_id": "ORD-05",
+    "shipping": 9.9,
+    "subtotal": 500.0,
+    "total": 609.9,
+    "vat": 100.0
+  },
+  "id": "05-boundary-500",
+  "input": {
+    "created_at": "2024-01-03",
+    "customer": {
+      "id": "CUST-1",
+      "name": "Acme",
+      "vip": false
+    },
+    "items": [
+      {
+        "category": "hardware",
+        "name": "Hw 3",
+        "quantity": 1,
+        "sku": "HW-3",
+        "unit_price": 500.0
+      }
+    ],
+    "order_id": "ORD-05",
+    "postal_code": "75001",
+    "shipping": {
+      "country": "FR"
+    }
+  },
+  "options": {}
+}

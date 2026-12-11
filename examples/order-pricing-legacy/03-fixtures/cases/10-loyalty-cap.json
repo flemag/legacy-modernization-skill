@@ -1,0 +1,40 @@
+{
+  "expected": {
+    "discount": 500.0,
+    "lines": [
+      {
+        "amount": 100001.0,
+        "sku": "HW-BIG"
+      }
+    ],
+    "order_id": "ORD-10",
+    "shipping": 0.0,
+    "subtotal": 100001.0,
+    "total": 119401.2,
+    "vat": 19900.2
+  },
+  "id": "10-loyalty-cap",
+  "input": {
+    "created_at": "2024-01-03",
+    "customer": {
+      "id": "CUST-1",
+      "name": "Acme",
+      "vip": false
+    },
+    "items": [
+      {
+        "category": "hardware",
+        "name": "Hw Big",
+        "quantity": 1,
+        "sku": "HW-BIG",
+        "unit_price": 100001.0
+      }
+    ],
+    "order_id": "ORD-10",
+    "postal_code": "75001",
+    "shipping": {
+      "country": "FR"
+    }
+  },
+  "options": {}
+}

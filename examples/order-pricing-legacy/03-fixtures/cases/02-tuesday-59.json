@@ -1,0 +1,40 @@
+{
+  "expected": {
+    "discount": 3.0,
+    "lines": [
+      {
+        "amount": 100.0,
+        "sku": "HW-1"
+      }
+    ],
+    "order_id": "ORD-02",
+    "shipping": 9.9,
+    "subtotal": 100.0,
+    "total": 126.3,
+    "vat": 19.4
+  },
+  "id": "02-tuesday-59",
+  "input": {
+    "created_at": "2024-01-02",
+    "customer": {
+      "id": "CUST-1",
+      "name": "Acme",
+      "vip": false
+    },
+    "items": [
+      {
+        "category": "hardware",
+        "name": "Hw 1",
+        "quantity": 1,
+        "sku": "HW-1",
+        "unit_price": 100.0
+      }
+    ],
+    "order_id": "ORD-02",
+    "postal_code": "59100",
+    "shipping": {
+      "country": "FR"
+    }
+  },
+  "options": {}
+}
