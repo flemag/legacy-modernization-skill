@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "project": "order-pricing-legacy",
+  "phase": 6,
+  "gates": {
+    "G0": { "status": "passed", "evidence": ["02-generated-audit/INTAKE-BRIEF.md"] },
+    "G1": { "status": "passed", "evidence": ["02-generated-audit/ARCHAEOLOGY-REPORT.md", "01-legacy-scan/legacy-scan.json"] },
+    "G2": { "status": "passed", "evidence": ["02-generated-audit/BUSINESS-RULES-CATALOG.md", "02-generated-audit/QUIRK-LEDGER.md"] },
+    "G3": { "status": "passed", "evidence": ["02-generated-audit/CHARACTERIZATION-PLAN.md", "03-fixtures/cases"] },
+    "G4": { "status": "passed", "evidence": ["02-generated-audit/MIGRATION-ROADMAP.md", "02-generated-audit/ADR-001-money-type.md"] },
+    "G5": { "status": "passed", "evidence": ["03-fixtures/diff-report.json", "05-shadow-report/SHADOW-REPORT.md", "02-generated-audit/BR-COVERAGE.md"] }
+  },
+  "lots": [
+    { "id": "LOT-01", "status": "done", "br": ["BR-001", "BR-002", "BR-003", "BR-004", "BR-005", "BR-006", "BR-007", "BR-008"], "flag": "pricing-v2" },
+    { "id": "LOT-02", "status": "done", "br": ["BR-001", "BR-002", "BR-003", "BR-004", "BR-005", "BR-006", "BR-007", "BR-008"], "flag": "pricing-shadow" }
+  ],
+  "quirks_open": 2
+}
