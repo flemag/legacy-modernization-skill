@@ -62,7 +62,9 @@ PLACEHOLDER_RE = re.compile(
     r"<(?!(?i:/?(br|b|i|em|strong|p|div|span|a|img|ul|ol|li|table|thead|tbody|tr|td|th|h[1-6]|code|pre|blockquote|hr)\b))[A-Za-z][^>\n]{0,60}>|\bTBD\b"
 )
 PLACEHOLDER_OWNERS = {"", "-", "unknown", "n/a", "na", "none", "tbd"}
-SOURCE_LOCATION_RE = re.compile(r"^[^:\s]+\.[A-Za-z0-9]+:\d+(-\d+)?$")
+SOURCE_LOCATION_RE = re.compile(
+    r"^([^:\s]+\.[A-Za-z0-9]+:\d+(-\d+)?|'?[^'\s!]+'?\![A-Z]{1,3}\d+)$"
+)
 BR_RE = re.compile(r"BR-\d{3}")
 QUIRK_RE = re.compile(r"QUIRK-\d{3}")
 
@@ -264,7 +266,9 @@ def check_readonly(root: Path) -> list[str]:
         if " -> " in path:
             path = path.split(" -> ", 1)[1]
         # git status paths are repo-root relative; the gate root may be a
-        # subdirectory (the worked example). Normalize before comparing.
+        # subdirectory (the worked example). Normalize before comparing,
+        # and ignore paths outside the gate root entirely.
+        outside_root = False
         try:
             top = subprocess.run(
                 ["git", "-C", str(Path(root)), "rev-parse", "--show-toplevel"],
@@ -274,10 +278,15 @@ def check_readonly(root: Path) -> list[str]:
             )
             if top.returncode == 0:
                 prefix = Path(root).resolve().relative_to(Path(top.stdout.strip()).resolve()).as_posix()
-                if prefix not in (".", "") and (path == prefix or path.startswith(prefix + "/")):
-                    path = path[len(prefix) + 1 :]
+                if prefix not in (".", ""):
+                    if path == prefix or path.startswith(prefix + "/"):
+                        path = path[len(prefix) + 1 :]
+                    else:
+                        outside_root = True
         except (OSError, subprocess.SubprocessError, ValueError):
             pass
+        if outside_root:
+            continue
         parts = Path(path).parts
         deliverable_dirs = {
             "reports",

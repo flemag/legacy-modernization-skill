@@ -368,5 +368,35 @@ class TestGateHardening(unittest.TestCase):
         self.assertTrue(any(v.startswith("src") for v in violations))
 
 
+class TestSheetNotation(unittest.TestCase):
+    def setUp(self):
+        self.repo = TempRepo()
+
+    def tearDown(self):
+        self.repo.cleanup()
+
+    def test_g2_sheet_cell_source_passes(self):
+        catalog = CATALOG.replace("pricing.py:12", "2024!Z37").replace("pricing.py:40", "2024!F6")
+        self.repo.write("BUSINESS-RULES-CATALOG.md", catalog)
+        self.repo.write("QUIRK-LEDGER.md", QUIRKS)
+        self.assertEqual(gates.evaluate_gate(2, self.repo.root).status, "passed")
+
+    def test_readonly_ignores_outside_root_files(self):
+        self.repo.write("a.py", "x = 1\n")
+        sub = self.repo.root / "sub"
+        sub.mkdir()
+        outer = self.repo.root
+        subprocess.run(["git", "-C", str(outer), "init", "-q"], check=True)
+        subprocess.run(["git", "-C", str(outer), "add", "-A"], check=True)
+        subprocess.run(
+            ["git", "-C", str(outer), "-c", "user.name=t", "-c",
+             "user.email=t@t", "commit", "-qm", "init"],
+            check=True,
+        )
+        (outer / "outside.py").write_text("y = 2\n", encoding="utf-8")
+        violations = gates.check_readonly(sub)
+        self.assertFalse(any("outside.py" in v for v in violations))
+
+
 if __name__ == "__main__":
     unittest.main()
