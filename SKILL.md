@@ -6,7 +6,7 @@ description: >
   or when asked to audit, document or refactor code whose business logic is
   undocumented and must not change behavior silently.
 license: MIT
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Legacy Modernizer
@@ -64,7 +64,7 @@ Violating a stop rule is a stop-the-line event: halt, report, get a human decisi
 - Deliverable: `ARCHAEOLOGY-REPORT.md` + `legacy-scan.json`.
 - Gate G1: report complete, diagram present, hotspots prioritized, tree clean outside `reports/`.
 
-Start with the deterministic scan — never read a monolith blind:
+Start with the deterministic scan — never read a monolith blind. For spreadsheets (`.xlsx`/`.xlsm`) the generic scan sees only a binary blob: run `scripts/excel-scan.py --file <workbook>` instead, and treat stored cell values (not displayed values) as the characterization truth:
 
 ```bash
 python3 scripts/legacy-scan.py --root . --out reports --format both --top 20

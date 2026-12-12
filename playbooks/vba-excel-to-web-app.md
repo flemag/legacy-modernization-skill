@@ -26,6 +26,11 @@ tools: [rubberduck]
 - **Array constants in formulas.** Hardcoded lookup tables inside formulas are business rules; translate them to catalog rows.
 - **Date system (1900 vs 1904)** and the fictitious 1900-02-29: date arithmetic near that boundary differs between Excel and any real calendar.
 - **Locale separators.** Comma-decimal locales change formula parsing on export.
+- **Orphan totals with dead references.** A headline total can survive as `#REF!` after rows were deleted (observed: `SUM(AY487,#REF!)`); inventory cached errors before trusting any total.
+- **Hardcoded anchors inside cumulative chains.** Running balances often mix typed constants (11, 11, 0) inside formula chains; the chain breaks silently at every manual reset. Map each anchor as a business-rule candidate.
+- **Magic conversion factors in stray notes.** A per-day conversion (e.g. -7,4296) may be documented only in one far-away cell note; search all texts for numbers near formulas.
+- **Dead counters for codes the validation never offers.** Whole counter blocks can test for a code (`"CET"`) that the entry list no longer contains; classify per block before migrating.
+- **Template sheets inherit cached errors.** The "next year" copy sheet carries prior errors; treat it as a template to characterize, not as clean ground.
 
 ## Mapping Table
 | Legacy pattern | Modern equivalent |
@@ -48,6 +53,7 @@ tools: [rubberduck]
 - Audit: every computed total reproducible from inputs, unlike the workbook original.
 
 ## Automated Tools
+- `scripts/excel-scan.py`: stdlib cartography of sheets, formulas (shared-formula aware), stored values, validations and cached errors for `.xlsx`/`.xlsm` when `legacy-scan.py` only sees a binary blob.
 - Rubberduck: inspections for unused variables, missing `Option Explicit`, long procedures.
 - Export modules to `.bas` text files so diffs and archaeology are possible at all.
 - Formula extraction scripts that list every formula, its precedents and its volatile functions.

@@ -114,7 +114,7 @@ Stack-specific migration guides in [`playbooks/`](playbooks/), each with a valid
 - [`SKILL.md`](SKILL.md) — the workflow brain (164 lines, progressive disclosure)
 - [`references/`](references/) — methodology loaded on demand, budgeted per phase
 - [`templates/`](templates/) — the gated deliverables
-- [`scripts/`](scripts/) — `legacy-scan.py`, `check-gates.py`, `diff-behavior.py`, `validate-skill.py` (Python standard library only)
+- [`scripts/`](scripts/) — `legacy-scan.py`, `excel-scan.py`, `check-gates.py`, `diff-behavior.py`, `validate-skill.py` (Python standard library only)
 - [`examples/`](examples/) — the worked before/after proof
 - [`evals/`](evals/) — behavioral evaluation suite
 - [`playbooks/`](playbooks/) — stack migration guides

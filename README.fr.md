@@ -114,7 +114,7 @@ Guides par stack dans [`playbooks/`](playbooks/), schéma validé (frontmatter +
 - [`SKILL.md`](SKILL.md) — le cerveau du workflow (164 lignes, divulgation progressive)
 - [`references/`](references/) — méthodologie chargée à la demande, budgétée par phase
 - [`templates/`](templates/) — les livrables soumis aux portes
-- [`scripts/`](scripts/) — `legacy-scan.py`, `check-gates.py`, `diff-behavior.py`, `validate-skill.py` (bibliothèque standard Python uniquement)
+- [`scripts/`](scripts/) — `legacy-scan.py`, `excel-scan.py`, `check-gates.py`, `diff-behavior.py`, `validate-skill.py` (bibliothèque standard Python uniquement)
 - [`examples/`](examples/) — la preuve avant/après complète
 - [`evals/`](evals/) — suite d'évaluation comportementale
 - [`playbooks/`](playbooks/) — guides de migration par stack
